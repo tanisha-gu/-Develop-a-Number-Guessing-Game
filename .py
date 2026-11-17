@@ -1,6 +1,6 @@
 import random
 import sys
-
+#funcition difficulty
 def get_difficulty():
     """Get difficulty level from user and set the range accordingly."""
     print("\nSelect difficulty:")
@@ -41,7 +41,7 @@ def get_user_guess(min_num, max_num):
                 print(f"Please enter a number between {min_num} and {max_num}.")
         except ValueError:
             print("Please enter a valid number.")
-
+#funsition game
 def play_game():
     """Main game function."""
     print("Welcome to the Number Guessing Game!")
