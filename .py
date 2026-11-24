@@ -29,7 +29,7 @@ def get_difficulty():
                 print("Invalid choice. Please enter a number between 1 and 4.")
         except ValueError:
             print("Please enter a valid number.")
-
+#here code of min and max number funcition
 def get_user_guess(min_num, max_num):
     """Get and validate user's guess."""
     while True:
