@@ -8,7 +8,7 @@ def get_difficulty():
     print("2. Medium (1-100)")
     print("3. Hard (1-200)")
     print("4. Custom range")
-    
+    #while loop condition 
     while True:
         try:
             choice = int(input("Enter your choice (1-4): "))
