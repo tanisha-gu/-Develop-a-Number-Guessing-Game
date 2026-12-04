@@ -12,6 +12,7 @@ def get_difficulty():
     while True:
         try:
             choice = int(input("Enter your choice (1-4): "))
+            #choose the number 1 to 4
             if choice == 1:
                 return 1, 50
             elif choice == 2:
